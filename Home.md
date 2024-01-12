@@ -1,0 +1,1 @@
+Welcome to The Sound and the Fury wiki!
